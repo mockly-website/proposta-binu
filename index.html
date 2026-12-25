@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Binu Vini &amp; Sapori, vino, distillati e cucina a Oristano (bozza)</title>
+<meta name="description" content="Bozza non ufficiale del sito di Binu Vini &amp; Sapori, in via de Castro 65 a Oristano: vino, distillati, cocktail, taglieri e cucina.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/sofia-sans-extra-condensed.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<p class="bozza">Bozza non ufficiale preparata da Mockly</p>
+
+<header class="testata">
+  <a class="marchio" href="#inizio" aria-label="Binu, torna all’inizio"><img src="logo.svg" alt="" width="48" height="46"></a>
+  <nav class="voci" aria-label="Principale">
+    <a href="#foto">Da bere e da mangiare</a>
+    <a href="#taglieri">Taglieri</a>
+    <a href="#dove">Orari e indirizzo</a>
+  </nav>
+  <a class="bottone" href="tel:+393807410486">Prenota</a>
+  <button class="apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<dialog class="menu" id="menu" aria-label="Menu">
+  <button class="chiudi" type="button">Chiudi</button>
+  <img src="foto/bancone-m.webp" alt="" width="760" height="950">
+  <nav aria-label="Menu">
+    <a href="#inizio" data-vai="vino">Vino</a>
+    <a href="#inizio" data-vai="distillati">Distillati</a>
+    <a href="#inizio" data-vai="cucina">Cucina</a>
+    <a href="#taglieri">Taglieri</a>
+    <a href="#dove">Orari e indirizzo</a>
+  </nav>
+  <a class="bottone" href="tel:+393807410486">Chiama 380 741 0486</a>
+</dialog>
+
+<main id="contenuto">
+  <section class="apertura" id="inizio" aria-labelledby="titolo">
+    <div class="scena">
+      <img data-scena="vino" class="su" src="foto/apri-vino.webp" srcset="foto/apri-vino-m.webp 760w, foto/apri-vino.webp 1440w" sizes="100vw" width="1440" height="1800" fetchpriority="high" alt="Una bottiglia di bollicine versata nel calice, accanto a un piatto di crudo di mare">
+      <img data-scena="distillati" src="foto/apri-distillati.webp" srcset="foto/apri-distillati-m.webp 760w, foto/apri-distillati.webp 1440w" sizes="100vw" width="1440" height="1800" alt="Un misurino versa un liquore rosso in un bicchiere con ghiaccio" aria-hidden="true">
+      <img data-scena="cucina" src="foto/apri-cucina.webp" srcset="foto/apri-cucina-m.webp 760w, foto/apri-cucina.webp 1440w" sizes="100vw" width="1440" height="1799" alt="Foglie di insalata cadono su una focaccia" aria-hidden="true">
+      <svg class="pelo" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 39H100V40H0Z"/></svg>
+    </div>
+    <h1 id="titolo">Binu Vini &amp; Sapori, <span>cave à manger a Oristano</span></h1>
+    <div class="parole" role="group" aria-label="Scegli cosa vedere">
+      <button type="button" data-parola="vino" aria-pressed="true"><span>Vino</span></button>
+      <button type="button" data-parola="distillati" aria-pressed="false"><span>Distillati</span></button>
+      <button type="button" data-parola="cucina" aria-pressed="false"><span>Cucina</span></button>
+    </div>
+    <p class="frase" aria-live="polite">Una vasta scelta di vini, da bere con i taglieri o con i piatti della cucina.</p>
+  </section>
+
+  <section class="nastro" id="foto" aria-label="Da bere e da mangiare">
+    <div class="fila" tabindex="0" role="group" aria-label="Foto da scorrere">
+      <figure data-cap="vino"><img src="foto/vino-tagliere-m.webp" srcset="foto/vino-tagliere-m.webp 760w, foto/vino-tagliere.webp 1440w" width="1440" height="1800" alt="Un calice di rosso davanti a un tagliere di salumi, pane e formaggi"><figcaption><b>Un rosso con il tagliere</b></figcaption></figure>
+      <figure data-cap="vino"><img src="foto/vino-melagrana-m.webp" srcset="foto/vino-melagrana-m.webp 760w, foto/vino-melagrana.webp 1440w" width="1440" height="1920" alt="Un calice di rosso e la battuta di manzo, con le bottiglie sullo scaffale"><figcaption><b>Un rosso con la battuta di manzo</b>Melagrana, rucola, cardoncelli e lazzone</figcaption></figure>
+      <figure data-cap="vino"><img src="foto/apri-vino-m.webp" srcset="foto/apri-vino-m.webp 760w, foto/apri-vino.webp 1440w" width="1440" height="1800" alt="Bollicine versate nel calice accanto a ostriche, gamberi e frutto della passione"><figcaption><b>Bollicine con il crudo di mare</b></figcaption></figure>
+      <figure data-cap="vino"><img src="foto/vino-battuta-m.webp" srcset="foto/vino-battuta-m.webp 760w, foto/vino-battuta.webp 1440w" width="1440" height="1920" loading="lazy" alt="Un calice di bianco davanti a un piatto di carne cruda"><figcaption><b>Un bianco con i piatti della cucina</b></figcaption></figure>
+
+      <figure data-cap="distillati"><img src="foto/berry-m.webp" srcset="foto/berry-m.webp 760w, foto/berry.webp 1440w" width="1440" height="1919" loading="lazy" alt="Cocktail viola con more e lime essiccato"><figcaption><b>Berry-Binu</b>Frutti rossi, ginger ale, limone e amarena</figcaption></figure>
+      <figure data-cap="distillati"><img src="foto/bloody-m.webp" srcset="foto/bloody-m.webp 760w, foto/bloody.webp 1440w" width="1440" height="1920" loading="lazy" alt="Cocktail rosso con sedano, limone e cetriolo"><figcaption><b>Bloody Binu</b></figcaption></figure>
+      <figure data-cap="distillati"><img src="foto/whisky-dolce-m.webp" srcset="foto/whisky-dolce-m.webp 760w, foto/whisky-dolce.webp 1440w" width="1440" height="1919" loading="lazy" alt="Whisky sour con un quadretto di cioccolato, accanto a una coppa di dolce"><figcaption><b>Whisky Sour</b>Bourbon e aromi di cioccolato</figcaption></figure>
+      <figure data-cap="distillati"><img src="foto/spritz-m.webp" srcset="foto/spritz-m.webp 760w, foto/spritz.webp 1440w" width="1440" height="1800" loading="lazy" alt="Due spritz preparati al bancone"><figcaption><b>Spritz</b></figcaption></figure>
+      <figure data-cap="distillati"><img src="foto/apri-distillati-m.webp" srcset="foto/apri-distillati-m.webp 760w, foto/apri-distillati.webp 1440w" width="1440" height="1800" loading="lazy" alt="Liquore rosso versato sul ghiaccio"><figcaption><b>Una selezione di distillati</b></figcaption></figure>
+
+      <figure data-cap="cucina"><img src="foto/fichi-m.webp" srcset="foto/fichi-m.webp 760w, foto/fichi.webp 1440w" width="1440" height="1920" loading="lazy" alt="Piatto di fichi a raggiera con bottarga e fonduta"><figcaption><b>Fichi e bottarga</b>Fonduta di pecorino</figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/manzetta-m.webp" srcset="foto/manzetta-m.webp 760w, foto/manzetta.webp 1440w" width="1440" height="1920" loading="lazy" alt="Carne cruda condita su un piatto verde acqua"><figcaption><b>Manzetta cruda condita</b>Ricotta salata, salsa verde e rapa bianca in agrodolce</figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/uovo-m.webp" srcset="foto/uovo-m.webp 760w, foto/uovo.webp 1440w" width="1440" height="1920" loading="lazy" alt="Uovo morbido con carciofi e guanciale in una ciotola bianca"><figcaption><b>Uovo morbido</b>Spuma di pecorino, carciofi, polvere di olive e guanciale croccante</figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/bruschette-m.webp" srcset="foto/bruschette-m.webp 760w, foto/bruschette.webp 1440w" width="1440" height="1920" loading="lazy" alt="Bruschette con le alici su un tagliere di legno"><figcaption><b>Bruschette</b>Burro e alici del Cantabrico</figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/polpette-m.webp" srcset="foto/polpette-m.webp 760w, foto/polpette.webp 1440w" width="1440" height="1920" loading="lazy" alt="Polpette in salsa in un tegamino d’acciaio"><figcaption><b>Polpette</b></figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/formaggio-m.webp" srcset="foto/formaggio-m.webp 760w, foto/formaggio.webp 1440w" width="1440" height="1800" loading="lazy" alt="Forma di pecorino tagliata, con una vena viola di mirto"><figcaption><b>Pecorino al mirto</b>A latte crudo, dei Formaggi Sa Marchesa</figcaption></figure>
+    </div>
+    <div class="frecce">
+      <button type="button" data-passo="-1">Indietro</button>
+      <button type="button" data-passo="1">Avanti</button>
+    </div>
+  </section>
+
+  <section class="taglieri" id="taglieri" aria-labelledby="t-taglieri">
+    <img src="foto/tagliere-m.webp" srcset="foto/tagliere-m.webp 760w, foto/tagliere.webp 1440w" sizes="(min-width: 1100px) 1040px, 92vw" width="1440" height="1921" loading="lazy" alt="Un tagliere lungo di salumi, pane, formaggi e olive portato al tavolo">
+    <h2 id="t-taglieri">Taglieri <span class="misure"><i>S</i> <i>M</i> <i>L</i></span></h2>
+    <p>Salumi e formaggi con il nostro pane artigianale, marmellate e olive a scabecciu. In tre misure.</p>
+  </section>
+
+  <section class="dove" id="dove" aria-labelledby="t-dove">
+    <img src="foto/bancone-m.webp" srcset="foto/bancone-m.webp 760w, foto/bancone.webp 1440w" sizes="(min-width: 1100px) 1040px, 92vw" width="1440" height="1800" loading="lazy" alt="Il bancone verde di Binu, con i calici appesi e le bottiglie sugli scaffali">
+    <h2 id="t-dove">Via de Castro&nbsp;65, Oristano</h2>
+    <p>Dal lunedì al sabato dalle&nbsp;18:00. Domenica chiuso.<br><small>Orari da confermare con Binu.</small></p>
+    <p>Per avere il tavolo è consigliata la prenotazione.</p>
+    <div class="azioni">
+      <a class="bottone" href="tel:+393807410486">Chiama 380 741 0486</a>
+      <a class="bottone chiaro" href="https://www.google.com/maps/search/?api=1&amp;query=Binu%2C%20Via%20de%20Castro%2065%2C%2009170%20Oristano" target="_blank" rel="noopener">Apri la mappa</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <a href="https://www.instagram.com/binu_viniesapori/" target="_blank" rel="noopener">Instagram</a>
+  <p>Bozza non ufficiale preparata da Mockly. Foto dal profilo Instagram di Binu.</p>
+</footer>
+<script src="pagina.js" defer></script>
+</body>
+</html>
