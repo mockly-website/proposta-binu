@@ -76,7 +76,7 @@
     const prima = attiva;
     attiva = n;
     nomi.forEach(k => bottoni[k].setAttribute('aria-pressed', k === n));
-    frase.textContent = frasi[n];
+    frase.textContent = Lingua.t(frasi[n]);
     foto[n].decode().catch(() => {}).then(() => { if (attiva === n) versa(n, prima); });
   }
 
@@ -152,6 +152,8 @@
   }));
   matchMedia('(min-width: 900px)').addEventListener('change', e => { if (e.matches && menu.open) menu.close(); });
 
+  addEventListener('lingua', () => { frase.textContent = Lingua.t(frasi[attiva]); livelli(); });
+  frase.textContent = Lingua.t(frasi[attiva]);
   addEventListener('resize', livelli);
   requestAnimationFrame(livelli);
 })();

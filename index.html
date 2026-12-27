@@ -19,10 +19,11 @@
   <a class="marchio" href="#inizio" aria-label="Binu, torna all’inizio"><img src="logo.svg" alt="" width="48" height="46"></a>
   <nav class="voci" aria-label="Principale">
     <a href="#foto">Da bere e da mangiare</a>
-    <a href="#taglieri">Taglieri</a>
+    <a href="carta.html">Carta</a>
     <a href="#dove">Orari e indirizzo</a>
   </nav>
-  <a class="bottone" href="tel:+393807410486">Prenota</a>
+  <button class="lingua" type="button" lang="en" aria-label="EN, read in English">EN</button>
+  <a class="bottone" href="#tavolo">Prenota</a>
   <button class="apri" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
 </header>
 
@@ -33,10 +34,10 @@
     <a href="#inizio" data-vai="vino">Vino</a>
     <a href="#inizio" data-vai="distillati">Distillati</a>
     <a href="#inizio" data-vai="cucina">Cucina</a>
-    <a href="#taglieri">Taglieri</a>
+    <a href="carta.html">Carta</a>
     <a href="#dove">Orari e indirizzo</a>
   </nav>
-  <a class="bottone" href="tel:+393807410486">Chiama 380 741 0486</a>
+  <a class="bottone" href="#tavolo">Prenota un tavolo</a>
 </dialog>
 
 <main id="contenuto">
@@ -53,7 +54,7 @@
       <button type="button" data-parola="distillati" aria-pressed="false"><span>Distillati</span></button>
       <button type="button" data-parola="cucina" aria-pressed="false"><span>Cucina</span></button>
     </div>
-    <p class="frase" aria-live="polite">Una vasta scelta di vini, da bere con i taglieri o con i piatti della cucina.</p>
+    <p class="frase" aria-live="polite" data-vivo>Una vasta scelta di vini, da bere con i taglieri o con i piatti della cucina.</p>
   </section>
 
   <section class="nastro" id="foto" aria-label="Da bere e da mangiare">
@@ -73,7 +74,7 @@
       <figure data-cap="cucina"><img src="foto/manzetta-m.webp" srcset="foto/manzetta-m.webp 760w, foto/manzetta.webp 1440w" width="1440" height="1920" loading="lazy" alt="Carne cruda condita su un piatto verde acqua"><figcaption><b>Manzetta cruda condita</b>Ricotta salata, salsa verde e rapa bianca in agrodolce</figcaption></figure>
       <figure data-cap="cucina"><img src="foto/uovo-m.webp" srcset="foto/uovo-m.webp 760w, foto/uovo.webp 1440w" width="1440" height="1920" loading="lazy" alt="Uovo morbido con carciofi e guanciale in una ciotola bianca"><figcaption><b>Uovo morbido</b>Spuma di pecorino, carciofi, polvere di olive e guanciale croccante</figcaption></figure>
       <figure data-cap="cucina"><img src="foto/bruschette-m.webp" srcset="foto/bruschette-m.webp 760w, foto/bruschette.webp 1440w" width="1440" height="1920" loading="lazy" alt="Bruschette con le alici su un tagliere di legno"><figcaption><b>Bruschette</b>Burro e alici del Cantabrico</figcaption></figure>
-      <figure data-cap="cucina"><img src="foto/polpette-m.webp" srcset="foto/polpette-m.webp 760w, foto/polpette.webp 1440w" width="1440" height="1920" loading="lazy" alt="Polpette in salsa in un tegamino d’acciaio"><figcaption><b>Polpette</b></figcaption></figure>
+      <figure data-cap="cucina"><img src="foto/polpette-m.webp" srcset="foto/polpette-m.webp 760w, foto/polpette.webp 1440w" width="1440" height="1920" loading="lazy" alt="Polpette in salsa in un tegamino d’acciaio"><figcaption><b>Polpette</b><span class="solo-en" lang="en" hidden>Meatballs in sauce</span></figcaption></figure>
       <figure data-cap="cucina"><img src="foto/formaggio-m.webp" srcset="foto/formaggio-m.webp 760w, foto/formaggio.webp 1440w" width="1440" height="1800" loading="lazy" alt="Forma di pecorino tagliata, con una vena viola di mirto"><figcaption><b>Pecorino al mirto</b>A latte crudo, dei Formaggi Sa Marchesa</figcaption></figure>
     </div>
     <div class="frecce">
@@ -86,6 +87,49 @@
     <img src="foto/tagliere-m.webp" srcset="foto/tagliere-m.webp 760w, foto/tagliere.webp 1440w" sizes="(min-width: 1100px) 1040px, 92vw" width="1440" height="1921" loading="lazy" alt="Un tagliere lungo di salumi, pane, formaggi e olive portato al tavolo">
     <h2 id="t-taglieri">Taglieri <span class="misure"><i>S</i> <i>M</i> <i>L</i></span></h2>
     <p>Salumi e formaggi con il nostro pane artigianale, marmellate e olive a scabecciu. In tre misure.</p>
+    <div class="azioni"><a class="bottone chiaro" href="carta.html">Leggi la carta</a></div>
+  </section>
+
+  <section class="tavolo" id="tavolo" aria-labelledby="t-tavolo">
+    <h2 id="t-tavolo">Un tavolo da Binu</h2>
+    <form id="modulo" novalidate>
+      <div class="domanda" role="group" aria-labelledby="d-quanti">
+        <p class="chiede" id="d-quanti"><b>Quanti siete</b> <small>obbligatorio</small></p>
+        <div class="conta">
+          <button type="button" data-persone="-1" aria-label="Una persona in meno">−</button>
+          <output id="persone" class="liquido" aria-live="polite" data-vivo>2</output>
+          <button type="button" data-persone="1" aria-label="Una persona in più">+</button>
+        </div>
+      </div>
+      <div class="quando">
+        <div class="domanda">
+          <label class="chiede" for="giorno"><b>Che giorno</b> <small>obbligatorio</small></label>
+          <input id="giorno" type="date" required aria-describedby="es-giorno nota-giorno avviso">
+          <small id="es-giorno">es. venerdì prossimo</small>
+        </div>
+        <div class="domanda">
+          <label class="chiede" for="ora"><b>A che ora</b> <small>obbligatorio</small></label>
+          <select id="ora" required aria-describedby="avviso"><option value="">es. 20:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option><option>21:30</option><option>22:00</option></select>
+        </div>
+      </div>
+      <p class="nota-giorno" id="nota-giorno" role="status" data-vivo></p>
+      <fieldset class="domanda">
+        <legend class="chiede"><b>Cosa vi va</b> <small>facoltativo</small></legend>
+        <div class="voglie">
+          <label data-parola="cucina"><input type="checkbox" name="voglia" value="taglieri"><span class="liquido">Taglieri</span></label>
+          <label data-parola="cucina"><input type="checkbox" name="voglia" value="cucina"><span class="liquido">Cucina</span></label>
+          <label data-parola="vino"><input type="checkbox" name="voglia" value="bere"><span class="liquido">Solo bere</span></label>
+        </div>
+      </fieldset>
+      <div class="telefonata">
+        <p class="chiede"><b>Da dire al telefono</b></p>
+        <p class="detto" id="detto" lang="it" data-vivo></p>
+        <p class="tradotto solo-en" id="tradotto" lang="en" data-vivo hidden></p>
+        <p class="avviso" id="avviso" role="alert" data-vivo></p>
+        <a class="bottone" id="chiama" href="tel:+393807410486">Chiama 380 741 0486</a>
+        <p><small>Il tavolo è confermato solo quando ve lo dicono loro.</small></p>
+      </div>
+    </form>
   </section>
 
   <section class="dove" id="dove" aria-labelledby="t-dove">
@@ -104,6 +148,8 @@
   <a href="https://www.instagram.com/binu_viniesapori/" target="_blank" rel="noopener">Instagram</a>
   <p>Bozza non ufficiale preparata da Mockly. Foto dal profilo Instagram di Binu.</p>
 </footer>
+<script src="lingua.js" defer></script>
 <script src="pagina.js" defer></script>
+<script src="tavolo.js" defer></script>
 </body>
 </html>
